@@ -158,13 +158,8 @@ html[data-theme-setting="light"] {
   color: #ffffff !important;
 }
 
-.cv .table-cv {
-  margin: 0 auto;
-}
-
-.cv table.table-cv td {
-  border-top: none !important;
-  padding: 1px !important;
+.cv .date-column {
+  transform: none !important;
 }
 
 .cv .date-column .badge {
