@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. Student in Computer Science and Engineering, <a href="https://cse.ewha.ac.kr/" target="_blank">Ewha Womans University</a>
+subtitle:
 
 profile:
   align: left
@@ -25,6 +25,8 @@ latest_posts:
   scrollable: true
   limit: 3
 ---
+
+**M.S. Student in Computer Science and Engineering**, [Ewha Womans University](https://cse.ewha.ac.kr/)
 
 I am an M.S. student in the Department of Computer Science and Engineering at Ewha Womans University (since Sep. 2025). Previously, I received my B.S. in Software Convergence from Seoul Women's University (Mar. 2020 - Feb. 2025, GPA: 4.03 / 4.5).
 
