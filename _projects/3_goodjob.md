@@ -1,7 +1,7 @@
 ---
 layout: page
 title: GoodJob
-description: Android diary application developed in the GURU2 bootcamp
+description: Android diary application developed in a university-led mobile bootcamp
 importance: 3
 category: undergraduate
 related_publications: false
@@ -11,7 +11,7 @@ related_publications: false
 
 ### Overview
 
-Developed an Android diary application during GURU2, a university-led mobile development bootcamp.
+Developed an Android diary application during a university-led mobile development bootcamp.
 
 ### Contributions
 

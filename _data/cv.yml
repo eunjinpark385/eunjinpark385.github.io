@@ -59,7 +59,7 @@ cv:
         url: https://github.com/eunjinpark385/GoodJob
         start_date: 2023-12
         end_date: 2024-02
-        summary: Developed an Android diary application in the GURU2 university bootcamp (Undergraduate).
+        summary: Developed an Android diary application in a university-led Android development bootcamp (Undergraduate).
         highlights:
           - Implemented UI using XML and Android SDK with local SQLite storage.
           - Received the Encouragement Prize for project quality and completeness.
