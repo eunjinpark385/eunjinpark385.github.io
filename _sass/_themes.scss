@@ -162,6 +162,14 @@ html[data-theme-setting="light"] {
   margin: 0 auto;
 }
 
-.cv .date-column {
-  padding-left: 1rem;
+.cv table.table-cv td {
+  border-top: none !important;
+  padding: 1px !important;
+}
+
+.cv .date-column .badge {
+  width: 75px;
+  white-space: normal;
+  word-spacing: 100vw;
+  line-height: 1.15;
 }
