@@ -157,3 +157,14 @@ html[data-theme-setting="light"] {
   background-color: var(--global-theme-color) !important;
   color: #ffffff !important;
 }
+
+.cv .table-cv {
+  margin: 0 auto;
+}
+
+.cv .table-cv .badge {
+  white-space: normal;
+  max-width: 80px;
+  line-height: 1.3;
+  padding: 0.35rem 0.45rem;
+}

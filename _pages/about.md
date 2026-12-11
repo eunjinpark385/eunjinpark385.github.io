@@ -5,7 +5,7 @@ permalink: /
 subtitle: M.S. Student in Computer Science and Engineering, <a href="https://cse.ewha.ac.kr/" target="_blank">Ewha Womans University</a>
 
 profile:
-  align: right
+  align: left
   image: prof_pic.jpg
   image_circular: false
   more_info: >
