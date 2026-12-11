@@ -7,25 +7,29 @@ subtitle: M.S. Student in Computer Science and Engineering, <a href="https://cse
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
     <p>Seoul, South Korea</p>
     <p>ej.park@ewha.ac.kr</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
 I am an M.S. student in the Department of Computer Science and Engineering at Ewha Womans University (since Sep. 2025). Previously, I received my B.S. in Software Convergence from Seoul Women's University (Mar. 2020 - Feb. 2025, GPA: 4.03 / 4.5).
 
 My research interests lie in **Multimodal Learning**, with a focus on **Vision-Language Models (VLM)** and **Audio-Language Models (ALM)**.
+
+<p class="mt-3">
+  <a href="https://grateful-error-af9.notion.site/CV-Portfolio-4334a74b54af80738bc3ea7b7ea04e3e" target="_blank" class="btn btn-sm z-depth-0" role="button">CV &amp; Portfolio (Notion)</a>
+</p>
