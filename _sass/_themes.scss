@@ -143,3 +143,17 @@ html[data-theme-setting="light"] {
     display: block;
   }
 }
+
+.cv .list-group {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cv .list-group > .list-group-item {
+  list-style: none;
+}
+
+.cv .badge.danger-color-dark {
+  background-color: var(--global-theme-color) !important;
+  color: #ffffff !important;
+}
